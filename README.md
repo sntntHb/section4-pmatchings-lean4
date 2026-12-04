@@ -1,5 +1,6 @@
 # Section-4 $P$-Matchings in Lean 4 (OP-1 & OP-4 of FORM-21120)
 
+[![Verify Lean 4](https://github.com/sntntHb/section4-pmatchings-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/section4-pmatchings-lean4/actions/workflows/verify.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24811559.svg)](https://doi.org/10.5281/zenodo.24811559)
 
 Machine-checked resolution in **pure Lean 4 (`v4.36.0`, zero external dependencies)** of **Open Questions OP-1 and OP-4** from Fenstermacher, Ganguly, Hedetniemi, and Laskar (*"$P$-Matchings in Graphs: A Brief Survey with Some Open Problems"*, [`arXiv:1805.03334`](https://arxiv.org/abs/1805.03334)) for all four remaining Section-4 matching parameters:
