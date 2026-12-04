@@ -7,8 +7,16 @@ authors:
     given-names: "Keito"
 version: "1.0.0"
 date-released: "2026-12-04"
+doi: "10.5281/zenodo.24811559"
 license: "MIT"
 repository-code: "https://github.com/sntntHb/section4-pmatchings-lean4"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24811559"
+    description: "Version 1.0.0 Zenodo archive"
+  - type: doi
+    value: "10.5281/zenodo.24811558"
+    description: "Concept Zenodo DOI (all versions)"
 keywords:
   - "lean4"
   - "graph-theory"

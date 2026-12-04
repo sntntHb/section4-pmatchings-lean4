@@ -1,5 +1,7 @@
 # Section-4 $P$-Matchings in Lean 4 (OP-1 & OP-4 of FORM-21120)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24811559.svg)](https://doi.org/10.5281/zenodo.24811559)
+
 Machine-checked resolution in **pure Lean 4 (`v4.36.0`, zero external dependencies)** of **Open Questions OP-1 and OP-4** from Fenstermacher, Ganguly, Hedetniemi, and Laskar (*"$P$-Matchings in Graphs: A Brief Survey with Some Open Problems"*, [`arXiv:1805.03334`](https://arxiv.org/abs/1805.03334)) for all four remaining Section-4 matching parameters:
 
 - **Closed-neighborhood independent matching number** $\beta_{\mathrm{cn}}(G)$ (`betaCn`)
@@ -52,4 +54,6 @@ Exhaustively checks all $33{,}868$ labeled simple graphs on $n = 0..6$ alongside
 ---
 
 ## Citation
-See [CITATION.cff](./CITATION.cff).
+- **Version DOI (`v1.0.0`):** [`10.5281/zenodo.24811559`](https://doi.org/10.5281/zenodo.24811559)
+- **Concept DOI (all versions):** [`10.5281/zenodo.24811558`](https://doi.org/10.5281/zenodo.24811558)
+- **Metadata:** [CITATION.cff](./CITATION.cff)
