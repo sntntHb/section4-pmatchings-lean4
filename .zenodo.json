@@ -1,0 +1,28 @@
+{
+  "title": "Sharp Bounds, Structural Hierarchy, and Exact Nordhaus-Gaddum Inequalities for Section-4 P-Matchings (FORM-21120 / arXiv:1805.03334) in Pure Lean 4",
+  "upload_type": "software",
+  "description": "Resolution of Open Questions OP-1 (sharp upper bounds and structural hierarchy) and OP-4 (exact Nordhaus-Gaddum sum and product inequalities with tight infinite witness families for every order n) for all four remaining Section-4 matching classes of Fenstermacher, Ganguly, Hedetniemi, and Laskar (arXiv:1805.03334 / Unsolved Science FORM-21120): closed-neighborhood independent matchings (cnbr), open-neighborhood independent matchings (onbr), edge-irredundant matchings (eIR), and vertex-irredundant matchings (vIR), including the exact feasible-region characterization and asymmetric-overtakes-symmetric phase transition for vIR matchings, machine-checked in pure Lean 4.36.0 core with zero external imports and standard axioms only.",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "lean4",
+    "graph-theory",
+    "matchings",
+    "nordhaus-gaddum",
+    "irredundant-matching",
+    "neighborhood-independent-matching",
+    "formal-verification",
+    "FORM-21120"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:1805.03334",
+      "relation": "isSupplementTo",
+      "scheme": "arxiv"
+    }
+  ]
+}
